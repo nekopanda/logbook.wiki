@@ -129,7 +129,7 @@ JavaScriptによる実装はJavaに比べてかなり遅いです。特にJavaSc
 |任務一覧|[QuestDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/QuestDto.html)|
 |建造報告書|[GetShipDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/GetShipDto.html)|
 |開発報告書|[CreateItemDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/CreateItemDto.html)|
-|開発報告書|[MissionResultDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/MissionResultDto.html)|
+|遠征報告書|[MissionResultDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/MissionResultDto.html)|
 
 ## データ受信時に処理をする
 航海日誌本家に実装されている機能です。詳しい使い方は本家のマニュアルを参照してください。ただし、以下の様な違いがあります。
