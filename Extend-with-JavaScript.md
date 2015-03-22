@@ -120,9 +120,16 @@ JavaScriptによる実装はJavaに比べてかなり遅いです。特にJavaSc
 
 対応するテーブルと取得可能なデータオブジェクトについては以下の通り
 
-|テーブル名|`data[0].get()`で取得できるデータ|
+|テーブル名|data[0].get()で取得できるデータ|
 |:----:|:-----:|
-|艦娘一覧|ShipDto|
+|ドロップ報告書|[BattleResultDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/BattleResultDto.html)|
+|艦娘一覧|[ShipDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/ShipDto.html)|
+|装備一覧|[ItemInfoDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/ItemInfoDto.html)|
+|遠征一覧|[MissionDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/internal/MasterData.MissionDto.html)|
+|任務一覧|[QuestDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/QuestDto.html)|
+|建造報告書|[GetShipDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/GetShipDto.html)|
+|開発報告書|[CreateItemDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/CreateItemDto.html)|
+|開発報告書|[MissionResultDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/MissionResultDto.html)|
 
 ## データ受信時に処理をする
 航海日誌本家に実装されている機能です。詳しい使い方は本家のマニュアルを参照してください。ただし、以下の様な違いがあります。
