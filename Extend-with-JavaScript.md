@@ -49,6 +49,7 @@ JavaScriptからJavaへのアクセス方法は、[The Nashorn Java API](http://
 |:----:|:----:|
 |ドロップ報告書|[logbook.scripting.BattleLogListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/BattleLogListener.html)|
 |艦娘一覧|[logbook.scripting.ShipItemListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/ShipItemListener.html)|
+|装備一覧|[logbook.scripting.ItemInfoListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/ItemInfoListener.html)|
 |遠征一覧|[logbook.scripting.MissionListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/MissionListener.html)|
 
 ### 例: 艦娘一覧への「改造可能」列の追加
@@ -124,7 +125,7 @@ JavaScriptによる実装はJavaに比べてかなり遅いです。特にJavaSc
 |:----:|:-----:|
 |ドロップ報告書|[BattleResultDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/BattleResultDto.html)|
 |艦娘一覧|[ShipDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/ShipDto.html)|
-|装備一覧|[ItemInfoDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/ItemInfoDto.html)|
+|装備一覧|[ItemInfo](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/gui/logic/ItemInfo.html)|
 |遠征一覧|[MissionDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/internal/MasterData.MissionDto.html)|
 |任務一覧|[QuestDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/QuestDto.html)|
 |建造報告書|[GetShipDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/GetShipDto.html)|
