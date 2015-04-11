@@ -141,7 +141,16 @@ JavaScriptによる実装はJavaに比べてかなり遅いです。特にJavaSc
 |遠征報告書|[MissionResultDto](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/dto/MissionResultDto.html)|
 
 ## データ受信時に処理をする
-航海日誌本家に実装されている機能です。詳しい使い方は[本家のマニュアル](https://kancolle.sanaechan.net/userscript.html)を参照してください。ただし、以下の様な違いがあります。
+航海日誌本家に実装されている機能です。使い方は[本家のマニュアル](https://kancolle.sanaechan.net/userscript.html)を参照してください。ただし、以下の様な違いがあります。
 
 - スクリプトの指定方法が本家だと設定画面からファイルを直接指定できますが、拡張版は上記のように規則に沿ったファイル名でスクリプト置くという方式を取っていて、本家の方法はサポートしていません。
 - 拡張版が対応しているのはJavaScriptのみです。
+
+### テーブルとの連携方法
+[ScriptData](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/ScriptData.html)クラスにkey-value形式でデータを保持できます。
+
+データ受信時に`ScriptData.setData()`でデータを入れると、テーブルスクリプトから`ScriptData.getData()`で入れたデータを取得して表示というようなことが可能です。ただし、航海日誌拡張版が想定していないデータからの更新だと自動更新が反応しないので、テーブルが更新されません。テーブルの更新を発動させるには、`ApplicationMain.main.get*`で対象のテーブルを取得して、`update()`メソッドを呼び出してください。
+
+    // 任務一覧を更新させる
+    ApplicationMain = Java.type("logbook.gui.ApplicationMain");
+    ApplicationMain.main.getQuestTable().update();
