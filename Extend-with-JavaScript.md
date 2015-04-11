@@ -58,6 +58,7 @@ JavaScriptからJavaへのアクセス方法は、[The Nashorn Java API](http://
 |艦娘一覧|[logbook.scripting.ShipItemListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/ShipItemListener.html)|
 |装備一覧|[logbook.scripting.ItemInfoListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/ItemInfoListener.html)|
 |遠征一覧|[logbook.scripting.MissionListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/MissionListener.html)|
+|任務一覧|[logbook.scripting.QuestListener](http://nekopandanet.sakura.ne.jp/logbook/javadoc/doc/logbook/scripting/QuestListener.html)|
 
 ### 例: 艦娘一覧への「改造可能」列の追加
 
