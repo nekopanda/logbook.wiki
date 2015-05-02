@@ -156,6 +156,8 @@ JavaScriptによる実装はJavaに比べてかなり遅いです。特にJavaSc
     ApplicationMain.main.getQuestTable().update();
 
 ## 同梱スクリプトのアップデート抑制
+(ver1.8.1から)
+
 スクリプトは`script`フォルダから読み込まれますが、航海日誌拡張版起動時に`templates/script`フォルダから更新のあったスクリプトをコピーして上書きします。同梱スクリプトを独自に変更したなどでこのアップデートを抑制したい場合は、`script/ignore_update.txt`にアップデートしないスクリプトの名前を書いてください。このファイルは航海日誌を一度でも起動すると空ファイルが作られます。
 
 例) `ignore_update.txt`
@@ -168,3 +170,5 @@ JavaScriptによる実装はJavaに比べてかなり遅いです。特にJavaSc
     XXX INFO script [XXX] 除外されているためアップデートされません: XXX\quest__basic.js
     XXX INFO script [XXX] 除外されているためアップデートされません: XXX\ship_remodel.js
     (一部長いのでXXXで省略)
+
+※ver1.8.0以前の航海日誌拡張版を起動すると`ignore_update.txt`が無視されて上書きされるので注意
