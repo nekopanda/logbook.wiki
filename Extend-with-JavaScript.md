@@ -155,7 +155,7 @@ JavaScriptによる実装はJavaに比べてかなり遅いです。特にJavaSc
     ApplicationMain = Java.type("logbook.gui.ApplicationMain");
     ApplicationMain.main.getQuestTable().update();
 
-## 同梱スクリプトによるアップデートの抑制
+## 同梱スクリプトのアップデート抑制
 スクリプトは`script`フォルダから読み込まれますが、航海日誌拡張版起動時に`templates/script`フォルダから更新のあったスクリプトをコピーして上書きします。同梱スクリプトを変更したなどでこのアップデートを抑制したい場合は、`script/ignore_update.txt`にアップデートしないスクリプトを書いてください。このファイルは航海日誌を一度でも起動すると空ファイルが作られます。
 
 例) `ignore_update.txt`
